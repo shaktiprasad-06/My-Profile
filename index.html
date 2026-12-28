@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio & Biodata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">My Portfolio</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#family">Family</a></li>
+    <li><a href="#biodata">Bio Data</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <img src="passport-photo.jpg" alt="Passport Photo" class="passport-photo">
+    <h1 class="editable" data-key="name">Ch. Shakti Prasad Patro</h1>
+    <p class="editable" data-key="tagline">IT Engineer | Indian Navy, INS Chilka</p>
+    <button class="btn" onclick="enableEdit()">✏️ Edit Website</button>
+    <button class="btn save-btn" id="saveBtn" onclick="saveChanges()">💾 Save Changes</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <h3>My Introduction</h3>
+    <p class="editable" data-key="about">I am a B.Tech Computer Science and Engineering student. I am interested in technology, programming, web development and learning new computer technologies. I am a hardworking, responsible and motivated person who wants to build a successful career in the IT industry.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Career Objective</h2>
+  <div class="card">
+    <p class="editable" data-key="objective">To obtain a challenging and responsible position in a reputed organization where I can use my technical knowledge, programming skills and problem-solving abilities. My objective is to continuously learn new technologies, contribute to the organization and develop myself as a successful IT professional.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="card">
+    <div class="info-grid">
+      <div class="info-box"><strong>Degree</strong><p class="editable" data-key="degree">B.Tech</p></div>
+      <div class="info-box"><strong>Branch</strong><p class="editable" data-key="branch">Computer Science & Engineering</p></div>
+      <div class="info-box"><strong>College</strong><p class="editable" data-key="college">Gandhi Academy of Technology and Engineering</p></div>
+      <div class="info-box"><strong>Course Year</strong><p class="editable" data-key="year">4th Year</p></div>
+      <div class="info-box"><strong>University</strong><p class="editable" data-key="university">BPUT, Odisha</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="card">
+    <h3 class="editable" data-key="jobTitle">IT Engineer</h3>
+    <div class="info-grid">
+      <div class="info-box"><strong>Organization</strong><p class="editable" data-key="organization">Indian Navy</p></div>
+      <div class="info-box"><strong>Work Location</strong><p class="editable" data-key="workLocation">INS Chilka, Odisha</p></div>
+      <div class="info-box"><strong>Position</strong><p class="editable" data-key="jobPosition">IT Engineer</p></div>
+      <div class="info-box"><strong>Experience</strong><p class="editable" data-key="jobDuration">First Job — Present</p></div>
+    </div>
+    <p class="editable" data-key="jobDescription" style="margin-top:18px;">
+      Started my professional career as an IT Engineer at INS Chilka, Indian Navy.
+      I look forward to applying my technical knowledge, learning from practical
+      experience, and developing my skills in information technology.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">My Skills</h2>
+  <div class="card">
+    <div class="skills">
+      <span class="skill editable" data-key="skill1">HTML</span>
+      <span class="skill editable" data-key="skill2">CSS</span>
+      <span class="skill editable" data-key="skill3">JavaScript</span>
+      <span class="skill editable" data-key="skill4">Java</span>
+      <span class="skill editable" data-key="skill5">MS Excel</span>
+      <span class="skill editable" data-key="skill6">Database</span>
+    </div>
+  </div>
+</section>
+
+<section id="family">
+  <h2 class="section-title">My Family</h2>
+  <div class="card">
+    <h3>Family Members</h3>
+    <div class="info-grid">
+      <div class="info-box"><strong>Father</strong><p class="editable" data-key="father">Father's Name</p></div>
+      <div class="info-box"><strong>Mother</strong><p class="editable" data-key="mother">Mother's Name</p></div>
+      <div class="info-box"><strong>Brother</strong><p class="editable" data-key="brother">Brother's Name</p></div>
+      <div class="info-box"><strong>Sister</strong><p class="editable" data-key="sister">Sister's Name</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Family Background</h3>
+    <p class="editable" data-key="familyBackground">I belong to a respectable and supportive family. My family has always encouraged me to focus on education, develop good values and work hard to achieve my goals. Their support motivates me to become a responsible and successful person.</p>
+  </div>
+</section>
+
+<section id="biodata">
+  <h2 class="section-title">My Bio Data</h2>
+  <div class="card">
+    <div class="info-grid">
+      <div class="info-box"><strong>Full Name</strong><p class="editable" data-key="bioName">Ch. Shakti Prasad Patro</p></div>
+      <div class="info-box"><strong>Date of Birth</strong><p class="editable" data-key="dob">DD / MM / YYYY</p></div>
+      <div class="info-box"><strong>Gender</strong><p class="editable" data-key="gender">Male</p></div>
+      <div class="info-box"><strong>Nationality</strong><p class="editable" data-key="nationality">Indian</p></div>
+      <div class="info-box"><strong>Languages</strong><p class="editable" data-key="languages">Odia, Hindi, English</p></div>
+      <div class="info-box"><strong>Address</strong><p class="editable" data-key="address">Your Address</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Hobbies & Interests</h2>
+  <div class="card">
+    <p class="editable" data-key="hobbies">Learning new technologies, programming, web development, listening to music, travelling and exploring new things.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="card">
+    <div class="info-grid">
+      <div class="info-box"><strong>Mobile</strong><p class="editable" data-key="mobile">Your Mobile Number</p></div>
+      <div class="info-box"><strong>Email</strong><p class="editable" data-key="email">your@email.com</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="currentYear"></span>
+  <span class="editable" data-key="footerName">Ch. Shakti Prasad Patro</span>
+  | Personal Portfolio & Bio Data
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
